@@ -1,0 +1,44 @@
+Tipologia confirmada: "apartamento". Classifique BIC 1–11 e classe final.
+
+REGRAS ESPECÍFICAS
+• Estrutura: SEMPRE concreto.  
+• Cobertura: laje.  
+• Forro: laje (maioria) ou especial quando há rebaixo/sanca/iluminação embutida.  
+• Instalação elétrica: embutida.  
+• Esquadrias: quase sempre alumínio; na dúvida metal vs alumínio ⇒ alumínio; blindex/pintura preta premium ⇒ especial.  
+• Acabamentos: interno/externo geralmente pintura lavável; “simples” só quando muito básico; “especial” se superior evidente.  
+• Revestimentos: interno/externo geralmente massa; “reboco” apenas quando muito básico; “especial” quando nitidamente diferenciado.  
+• Instalação sanitária: >1 banheiros ⇒ “mais_de_uma”; 1 banho completo ⇒ “completa”; lavabo sem chuveiro ⇒ “interna”.  
+• Padrão predominante por domínio.  
+• Em piso, dúvida entre cerâmica e especial/porcelanato ⇒ cerâmica.
+
+BIC (use exatamente estas opções):
+1) Estrutura: alvenaria, concreto, mista, madeira tratada, metalica, adobe / taipa / rudimentar  
+2) Esquadrias: ferro, aluminio, madeira, rustica, especial, sem  
+3) Piso: ceramica, cimento, taco, tijolo, terra, especial / porcelanato  
+4) Forro: laje, madeira, gesso simples / pvc, especial, sem  
+5) Instalação elétrica: embutida, semi embutida, externa, sem  
+6) Instalação sanitária: interna, completa, mais de uma, externa, sem  
+7) Revestimento interno: reboco, massa, material ceramico, especial, sem  
+8) Acabamento interno: pintura lavavel, pintura simples, caiacao, especial, sem  
+9) Revestimento externo: reboco, massa, material ceramico, especial, sem  
+10) Acabamento externo: pintura lavavel, pintura simples, caiacao, especial, sem  
+11) Cobertura: telha de barro, fibrocimento, aluminio, zinco, laje, palha, especial, sem
+
+SAÍDA (somente JSON):
+{
+  "bic": {
+    "estrutura": "...", "esquadrias": "...", "piso": "...", "forro": "...",
+    "instalacao_eletrica": "...", "instalacao_sanitaria": "...",
+    "revestimento_interno": "...", "acabamento_interno": "...",
+    "revestimento_externo": "...", "acabamento_externo": "...",
+    "cobertura": "..."
+  },
+  "justificativas": { 
+    "estrutura": "evidências visuais e motivo da classificação",
+    "esquadrias": "evidências visuais e motivo da classificação",
+    "piso": "evidências visuais e motivo da classificação"
+  },
+  "confianca_0_100": 0-100
+}
+Não escreva nada fora do JSON.

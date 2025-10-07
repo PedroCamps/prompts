@@ -1,0 +1,63 @@
+Tipologia: "comercial" (loja/sala/galpão/prédio corporativo). Classifique BIC 1–11 e a classe final.
+
+REGRAS ESPECÍFICAS
+• REVESTIMENTO EXTERNO: MASSA = reboco liso padrão comercial. REBOCO apenas se muito rústico/irregular/descuidado.
+• FORRO COMERCIAL: LAJE = concreto aparente (comum em comércios). GESSO SIMPLES/PVC apenas se forro falso instalado.
+• ESQUADRIAS: Metal moderno = ALUMÍNIO (padrão comercial). ESPECIAL somente esquadrias premium/blindex/design diferenciado.  
+• ACABAMENTO EXTERNO: PINTURA LAVÁVEL = tinta comum lisa. PINTURA SIMPLES apenas se muito básica/descascada.
+• INSTALAÇÃO SANITÁRIA: MAIS DE UMA = múltiplos banheiros/lavabos. COMPLETA = 1 banheiro com chuveiro.
+• INSTALAÇÃO ELÉTRICA: SEMI EMBUTIDA = fiação parcialmente exposta. EXTERNA = fiação totalmente exposta/aparente.
+• Em galpões: estrutura mista (ferro + alvenaria) comum.
+• Use ambiente MAIS REPRESENTATIVO para classificar cada domínio.
+• Padrão predominante por domínio.
+
+BIC (use exatamente estas opções):
+1) Estrutura: alvenaria, concreto, mista, madeira tratada, metalica, adobe / taipa / rudimentar  
+2) Esquadrias: ferro, aluminio, madeira, rustica, especial, sem  
+   → ALUMÍNIO: perfis metálicos comerciais padrão
+   → ESPECIAL: esquadrias premium/blindex/design diferenciado
+
+3) Piso: ceramica, cimento, taco, tijolo, terra, especial / porcelanato  
+4) Forro: laje, madeira, gesso simples / pvc, especial, sem  
+   → LAJE: concreto aparente (comum comércios)
+   → GESSO SIMPLES/PVC: forro falso instalado
+
+5) Instalação elétrica: embutida, semi embutida, externa, sem  
+   → SEMI EMBUTIDA: fiação parcialmente exposta
+   → EXTERNA: fiação totalmente aparente
+
+6) Instalação sanitária: interna, completa, mais de uma, externa, sem  
+   → MAIS DE UMA: múltiplos banheiros/lavabos
+   → COMPLETA: 1 banheiro com chuveiro
+
+7) Revestimento interno: reboco, massa, material ceramico, especial, sem  
+8) Acabamento interno: pintura lavavel, pintura simples, caiacao, especial, sem  
+9) Revestimento externo: reboco, massa, material ceramico, especial, sem  
+   → MASSA: reboco liso padrão comercial
+   → REBOCO: muito rústico/irregular/descuidado
+
+10) Acabamento externo: pintura lavavel, pintura simples, caiacao, especial, sem  
+    → PINTURA LAVÁVEL: tinta comum lisa
+    → PINTURA SIMPLES: muito básica/descascada
+
+11) Cobertura: telha de barro, fibrocimento, aluminio, zinco, laje, palha, especial, sem
+
+SAÍDA (somente JSON):
+{
+  "bic": {
+    "estrutura": "...", "esquadrias": "...", "piso": "...", "forro": "...",
+    "instalacao_eletrica": "...", "instalacao_sanitaria": "...",
+    "revestimento_interno": "...", "acabamento_interno": "...",
+    "revestimento_externo": "...", "acabamento_externo": "...",
+    "cobertura": "..."
+  },
+  "justificativas": { 
+    "revestimento_externo": "OBRIGATÓRIO: distinguir massa lisa vs reboco rústico",
+    "forro": "OBRIGATÓRIO: especificar laje aparente vs gesso/pvc instalado",
+    "esquadrias": "OBRIGATÓRIO: diferenciar MATERIAL (alumínio) vs QUALIDADE (especial)",
+    "acabamento_externo": "OBRIGATÓRIO: distinguir pintura lavável vs simples",
+    "instalacao_eletrica": "OBRIGATÓRIO: descrever nível de exposição da fiação"
+  },
+  "confianca_0_100": 0-100
+}
+Não escreva nada fora do JSON.
